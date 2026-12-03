@@ -65,7 +65,7 @@ function parseRoute(pathname: string): { type: 'home' | 'about' | 'contact' | 's
   }
 
   // Check for electrical-services
-  if (path === 'electrical-services') return { type: 'home' };
+  if (path === 'electrical-services') return { type: 'service-redirect', target: '/' };
 
   return { type: '404' };
 }

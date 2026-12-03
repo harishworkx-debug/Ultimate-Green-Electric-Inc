@@ -49,7 +49,7 @@ export default function HomePage() {
     <>
       <SEO
         title="Electrician in Mission Viejo, CA | Ultimate Green Electric"
-        description="Top-rated licensed electrician in Mission Viejo, CA (Lic #999000). Residential, commercial, panel upgrades, EV chargers & fast electrical repairs. Call (949) 312-6033."
+        description="Need a reliable electrician in Mission Viejo or Orange County? Ultimate Green Electric provides electrical repairs, panel upgrades, wiring, lighting and EV charger installation. Call for a free estimate."
         canonical="/"
         schema={[organizationSchema(), webSiteSchema(), localBusinessSchema(), faqSchema(HOME_FAQS)]}
       />
@@ -79,7 +79,7 @@ export default function HomePage() {
 
               {/* Single Clear H1 */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-display font-extrabold text-white leading-tight mb-5 tracking-tight text-shadow-lg">
-                Electrician Mission Viejo CA — <span className="text-primary-400">Ultimate Green Electric</span>
+                Licensed Electrician in Mission Viejo & <span className="text-primary-400">South Orange County</span>
               </h1>
 
               {/* Supporting Topics Subtitle */}
